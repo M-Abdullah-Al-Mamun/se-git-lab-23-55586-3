@@ -1,0 +1,11 @@
+Card Serial: T-01
+
+Card Title: View all vehicle modification application
+
+User Story:
+As an administrator, I want to view all vehicle modification applications so that I can identify applications that need to be reviewed.
+
+Acceptance Criteria:
+1. All vehicle modification applications should be displayed.
+2. Application details should be visible.
+3. The administrator should be able to identify applications that need review.
