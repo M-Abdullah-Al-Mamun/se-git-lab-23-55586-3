@@ -1,0 +1,11 @@
+Card Serial: T-02
+
+Card Title: View vehicle details and owner information
+
+User Story:
+As an administrator, I want to view vehicle details and owner information so that I can verify the vehicle before approving any modification.
+
+Acceptance Criteria:
+1. Vehicle details must be displayed correctly.
+2. Owner information must be displayed clearly.
+3. Required technical information must be available for verification.
