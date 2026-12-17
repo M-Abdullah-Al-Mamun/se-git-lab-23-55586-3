@@ -2,3 +2,9 @@
 
 # \- Updated project features documentation.
 
+
+
+\- Added T-02 vehicle details and owner information feature.
+
+\- Updated project features documentation.
+
